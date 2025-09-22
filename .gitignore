@@ -1,0 +1,52 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### IntelliJ IDEA ###
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+### Eclipse ###
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+### NetBeans ###
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+build/
+
+### VS Code ###
+
+# VS Code
+.vscode/
+
+### Mac OS ###
+# Mac OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Java
+*.class
+
+# Environment
+.env
+
+# Others
+*.swp
+*~
